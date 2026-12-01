@@ -8,8 +8,7 @@ assigns them to lifecycle segments, and uses **Claude to do what LLMs are
 actually good at**: explaining every score in plain English and drafting
 segment-specific outreach — never doing the arithmetic.
 
-> 📸 *Screenshots coming — 2-minute local setup below, or deploy free on
-> Streamlit Community Cloud.*
+> LINK TO DEMO https://ai-lead-scoring-engine-djobjeanfjnptdihsbmdwg.streamlit.app/
 
 Companion project to my [AI Marketing Analytics Dashboard](https://github.com/chrisdre2501) —
 same fictional brand: that project analyzes the campaigns, this one analyzes
